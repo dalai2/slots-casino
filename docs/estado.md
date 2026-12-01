@@ -42,6 +42,6 @@
     `japtranslator`: el débito y el crédito del callback deben ir en una
     transacción.
   - Proveedor de SMS, proveedor de KYC y vigilante de cadena para USDT.
-- **Repo**: privado, https://github.com/dalai2/slots-casino (rama `main`).
+- **Repo**: público desde el 1 dic 2026, https://github.com/dalai2/slots-casino (rama `main`).
 - **Legal**: operar o promover esto con dinero real en México exige permiso de
   SEGOB. Es maqueta y demo de capacidades.
