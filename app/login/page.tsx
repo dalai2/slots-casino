@@ -40,6 +40,7 @@ export default function Login() {
         </div>
         {error ? <p className="err" role="alert">{error}</p> : null}
         <button className="btn" type="submit">Log in</button>
+        <span className="lbl" style={{ textAlign: "center" }}>New here? <Link href="/signup">Create an account</Link>. Accounts are erased when the server restarts.</span>
         <div className="card" style={{ marginTop: 8 }}>
           <h2>Forgot your password?</h2>
           <p className="note">In the real product we text a one-time code to your number. Not part of this mockup: every account lives in memory and disappears when the server restarts.</p>
